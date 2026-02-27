@@ -16,3 +16,11 @@
 * Paralyzing - Small chance per attack to "jail" targets, making them unable to move positions for a few seconds Blinded - You have a chance to be Blinded for couple of seconds when a champion attacks you and hits you Plagued - Infects nearby creatures with a Poison effect
 * Reflective - A small portion of damage is reflected back at the attacker
 * Shielding - Periodically shields itself from all damage
+
+## Configs:
+
+**You can check configs here:**
+
+[Client side Config](https://github.com/crystalx375/Champions/wiki/Client-Config)
+
+[Server side Configs](https://github.com/crystalx375/Champions/wiki/Server-Configs)
