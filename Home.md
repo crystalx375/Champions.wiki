@@ -17,10 +17,8 @@
 * Reflective - A small portion of damage is reflected back at the attacker
 * Shielding - Periodically shields itself from all damage
 
-## Configs:
-
-**You can check configs here:**
+## Config:
 
 [Client side Config](https://github.com/crystalx375/Champions/wiki/Client-Config)
 
-[Server side Configs](https://github.com/crystalx375/Champions/wiki/Server-Configs)
+[Server side Config](https://github.com/crystalx375/Champions/wiki/Server-Configs)
