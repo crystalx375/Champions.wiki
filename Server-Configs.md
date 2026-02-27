@@ -10,37 +10,37 @@
 # Champions Server
 
 # Tier 0 (not champion)
-tier0_weight = 7500
+tier0_weight = 9320
 
 # Tier 1
 tier1_affixes_count = 1
-tier1_weight = 1250
+tier1_weight = 500
 tier1_growth_health = 1.5
 tier1_growth_strength = 1.5
 
 # Tier 2
 tier2_affixes_count = 2
-tier2_weight = 700
-tier2_growth_health = 3.0
-tier2_growth_strength = 2.2
+tier2_weight = 150
+tier2_growth_health = 4.0
+tier2_growth_strength = 3.0
 
 # Tier 3
 tier3_affixes_count = 3
-tier3_weight = 450
-tier3_growth_health = 6.0
-tier3_growth_strength = 3.0
+tier3_weight = 30
+tier3_growth_health = 7.0
+tier3_growth_strength = 5.0
 
 # Tier 4
 tier4_affixes_count = 4
-tier4_weight = 99
+tier4_weight = 3
 tier4_growth_health = 12.0
-tier4_growth_strength = 4.0
+tier4_growth_strength = 7.0
 
 # Tier 5
 tier5_affixes_count = 8
 tier5_weight = 1
 tier5_growth_health = 30.0
-tier5_growth_strength = 6.0
+tier5_growth_strength = 10.0
 
 # Maximum tier for bosses (Wither, Ender Dragon)
 max_boss_tier = 0
@@ -67,6 +67,7 @@ magnetic_affix = true
 dampening_affix = true
 lively_affix = true
 blinded_affix = true
+paralyzing_affix = true
 
 # Arctic
 # Cooldown between arctic bullets (ticks)
@@ -128,5 +129,12 @@ shield_working_time = 100
 blind_chance = 0.2
 # Blind effect duration (ticks)
 blind_duration = 80
+
+# Paralyzing
+# Chance to paralyze (1.0 - 0)
+paralyzing_chance = 0.1
+# Paralyze effect duration (ticks)
+paralyzing_duration = 60
+
 </code>
 </pre>
