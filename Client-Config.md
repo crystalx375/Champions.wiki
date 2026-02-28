@@ -24,6 +24,9 @@ x_offset_text = 0
 x_offset_bar = 0
 x_offset_affixes = 0
 
+# Will champions render through walls when cache_server has champions?
+always_render = false
+
 # Time cache for champions (millis) (max = 32767)
 cache_client = 1000
 cache_server = 5000
