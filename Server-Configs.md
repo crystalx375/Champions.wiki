@@ -90,13 +90,13 @@ plagued_poison_amplifier = 0
 
 # Infected
 # Ticks between spawning silverfish
-time_before_infecting = 300
+time_before_infecting = 600
 # Max silverfish that can exist around champion
 max_silverfish_count = 10
 # Base number of silverfish to spawn
-infected_silverfish = 3
+infected_silverfish = 4
 # Additional silverfish (health * factor)
-infected_factor_health = 0.1
+infected_factor_health = 0
 
 # Reflective
 # Damage reflected back to the attacker
@@ -104,12 +104,22 @@ reflection_damage = 2
 
 # Healing
 # Amount of heal
-entity_heal = 2
+entity_heal = 1
+# Amount of heal when champions doesn't have target
+entity_heal_no_target = 4
 # Ticks between healing
 when_entity_heal = 20
 
 # Knocking
 knocking_strength = 1.5
+
+# Magnetic
+# Cooldown duration (ticks)
+magnetic_cooldown = 600
+# Pull time (ticks)
+magnetic_pull_time = 150
+# Pull strength
+magnetic_strength = 1
 
 # Hasty
 # Speed effect amplifier
@@ -135,6 +145,5 @@ blind_duration = 80
 paralyzing_chance = 0.1
 # Paralyze effect duration (ticks)
 paralyzing_duration = 60
-
 </code>
 </pre>
