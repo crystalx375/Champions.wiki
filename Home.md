@@ -1,4 +1,16 @@
-# Welcome to the Champions wiki!
+# Champions
+
+Here you will find everything you would like to see (maybe?)
+
+So:
+
+[Localization and his example](https://github.com/crystalx375/Champions/wiki/Localization)
+
+[Config (Client side)](https://github.com/crystalx375/Champions/wiki/Client-Config)
+
+[Config (Server side)](https://github.com/crystalx375/Champions/wiki/Server-Configs)
+
+Thats all for now
 
 ### All Affixes:
 
@@ -17,9 +29,3 @@
 **Plagued** - Infects nearby creatures with a Poison effect  
 **Reflective** - A small portion of damage is reflected back at the attacker  
 **Shielding** - Periodically shields itself from all damage
-
-## Config:
-
-[Client side Config](https://github.com/crystalx375/Champions/wiki/Client-Config)
-
-[Server side Config](https://github.com/crystalx375/Champions/wiki/Server-Configs)
